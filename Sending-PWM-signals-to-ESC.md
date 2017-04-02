@@ -32,18 +32,30 @@ The demo uses PIN-B7 of the STM32F4 board to drive PWM signals to the ESC. You n
 
 ## Build and loading into board
 Compiling is the same as that of compiling the code in the `master` branch. Just run `make`.
-(ASCII movie)
+
+[![asciicast](https://asciinema.org/a/3ino6qzffg7qr30fhmxxnvwpb.png)](https://asciinema.org/a/3ino6qzffg7qr30fhmxxnvwpb)
+
 To load and run the code, you need **three** open terminal windows. In each window, do the following:
 1. Run `openocd -f stm32f4.cfg`
-(ASCII movie)
+
+[![asciicast](https://asciinema.org/a/4roy9inn2j0iu7bj7fkfijw29.png)](https://asciinema.org/a/4roy9inn2j0iu7bj7fkfijw29)
+
+(**Don't kill the openocd process by pressing Ctrl+C! I just couldn't stop asciinema recording without doing so first, so just let openocd run and move on to another terminal window**)
+
 2. Run `arm-none-eabi-gdb build/pwm_to_esc.elf`. This will bring you to a prompt that's the same as a regular GDB prompt. In the prompt, run:
     1. `tar ext :3333`
     2. `mon reset halt`
     3. `load` and then `run`
-(ASCII movie)
+
+[![asciicast](https://asciinema.org/a/andtlq66899i74zgekc2e7cae.png)](https://asciinema.org/a/andtlq66899i74zgekc2e7cae)
+
+(**Again, don't quit GDB. I really gotta learn how to cut asciinema videos...**)
+
 3. Run `ls -cltr /dev/tty*` to find the associated serial interface of the board. We will want to connect to the one in the bottom-most line (aka the most recently modified one).
-(ASCII movie)
-For example, if what we get is `/dev/ttyACM1`, then we connect to that serial interace by running `screen /dev/ttyACM1` (you can use **minicom** too if you want, whatever connects you to a serial interface). Your terminal screen should look like this: (picture)
+
+[![asciicast](https://asciinema.org/a/919svkwghdt3zx2av2hka8496.png)](https://asciinema.org/a/919svkwghdt3zx2av2hka8496)
+
+For example, if what we get is `/dev/ttyACM1`, then we connect to that serial interace by running `sudo screen /dev/ttyACM1` (you can use **minicom** too if you want, whatever connects you to a serial interface).
 
 ## Shell Commands
 After connecting to the serial interface, the prompt accepts the following commands. Type these commands in and press Enter:
