@@ -2,7 +2,7 @@
 > by Mav Cuyugan
 
 ## Testing the components
-Hardware components testing can be found in the `<root directory>/test_hardware` folder:
+Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
 1. [Sending PWM signals to a single brushless motor](Sending-PWM-signals-to-ESC)
 2. Testing gyroscope module (coming soon)
 3. Testing accelerometer module (coming soon)
