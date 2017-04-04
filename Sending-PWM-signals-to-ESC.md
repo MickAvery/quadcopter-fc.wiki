@@ -2,7 +2,7 @@
 Navigate to `<root directory>/test_hardware/PWM_TO_ESC/`
 
 ## Introduction
-Quadcopters generate thrust by using brushless motors. To do this, flight controllers drive motors using an intermediary [**Electronic Speed Controller (ESC)**](https://en.wikipedia.org/wiki/Electronic_speed_control). Flight controllers send [**Pulse Width Modulation (PWM)**](https://en.wikipedia.org/wiki/Pulse-width_modulation) signals to the ESC, which in turn produces an AC power output to the brushless motors causing them to spin.
+Quadcopters generate thrust using brushless motors. To do this, flight controllers drive motors using an intermediary [**Electronic Speed Controller (ESC)**](https://en.wikipedia.org/wiki/Electronic_speed_control). Flight controllers send [**Pulse Width Modulation (PWM)**](https://en.wikipedia.org/wiki/Pulse-width_modulation) signals to the ESC, which in turn produces an AC power output to the brushless motors causing them to spin.
 
 It is therefore very important to familiarize yourself on how to generate PWM signals to send to the ESC's. In this demo, PWM signals are controlled by user inputs from a serial monitor prompt, and then sent to an ESC.
 
