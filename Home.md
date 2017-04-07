@@ -7,4 +7,4 @@ Hardware components testing can be found in the `<root directory>/test_hardware/
 2. Testing gyroscope module (coming soon)
 3. Testing accelerometer module (coming soon)
 4. Testing Bluetooth 2.0 module (HC-05) (coming soon)
-5. Testing Bluetooth LE module (coming soon)
+5. Testing Bluetooth LE module (TI CC256XQFNEM Bluetooth LE module) (coming soon)
