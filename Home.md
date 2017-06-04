@@ -1,6 +1,9 @@
 # Quadcopter Flight Controller
 > by Mav Cuyugan
 
+## Development workflow
+* Coding style guidelines
+
 ## Testing the components
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
 1. [Sending PWM signals to a single brushless motor](Sending-PWM-signals-to-ESC)
