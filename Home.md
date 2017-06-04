@@ -2,7 +2,7 @@
 > by Mav Cuyugan
 
 ## Development workflow
-* Coding style guidelines
+* [Coding style guidelines](Coding-Style-Guidelines)
 
 ## Testing the components
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
