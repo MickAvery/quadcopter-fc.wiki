@@ -1,6 +1,7 @@
 # Coding Style Guidelines
 
 ## 2-SPACES!!! NO TABS!!!!
+Let's not get into this argument, 2-spaces and no tabs whatsoever.
 
 ## Naming Conventions
 1. API Functions
