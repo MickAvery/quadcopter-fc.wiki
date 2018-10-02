@@ -13,3 +13,6 @@ Hardware components testing can be found in the `<root directory>/test_hardware/
 4. Testing ST LSM6DSL 6-axis MEMS accelerometer + gyroscope module (coming soon)
 5. Testing Bluetooth 2.0 module (HC-05) (coming soon)
 6. Testing Bluetooth LE module (TI CC256XQFNEM Bluetooth LE module) (coming soon)
+
+## Hardware design
+1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
