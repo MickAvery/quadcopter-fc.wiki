@@ -41,3 +41,14 @@ A_batt >= (2 * A_motor)
 The ESC amperage is easy to get since it's always on the package. If the EMAX MT2216 draws 14.6A, then we need at least a 30A ESC.
 
 For the battery, some computation is needed. Take the battery capacity (in mAh) and multiply it by the discharge rate (in C). If your battery's capacity is 2800mAh and its discharge rate is 30C, then `A_batt = (2800mAh) * (30C) = 84A`, which is clearly more than twice the motor needs.
+
+## Making sure you have enough thrust
+
+Your motors need to provide enough thrust to lift your multicopter off the ground. A general rule is that the total thrust provided by the motors has to be more than twice the total weight of your multicopter. Referring to the MEAX MT2216 spec sheet from above, we get the thrust under certain conditions:
+
+```
+Propeller: EMAX1045
+V_batt: 14.8
+
+Thrust = 950g
+```
