@@ -1,1 +1,5 @@
 To automate regression testing and to find bugs fast, I've added Continuous Integration to the development workflow. [Head to this link](https://travis-ci.org/MickAvery/quadcopter_flight_controller) to check out the results of the latest trigger.
+
+Why would I go through the trouble of setting up Continuous Integration? Thanks to the folks at Shaw that I've worked with on my first coop term, I've seen the benefits of automating test procedures especially when working with teams. Bugs are spotted much more quickly, and it can be determined if a change introduces a bug in a component that was previously working (regression testing).
+
+Open the file `./.travis.yaml` to see what happens on each trigger. The first thing that that TravisCI does is installing all the project dependencies (`make install`). Then, it does a build test to make sure the project compiles (`make`). It then starts the unit tests (`make check`), and finally it does a static analysis using `cppcheck` (`make cppcheck`).
