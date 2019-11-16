@@ -10,7 +10,7 @@
 * Pin assignments can be found in the schematic in `docs/`
 
 ## Testing the components
-A test shell is available to the user when interfacing to the device via UART.
+A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
 
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
 1. [Sending PWM signals to a single brushless motor](Sending-PWM-signals-to-ESC)
