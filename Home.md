@@ -5,6 +5,10 @@
 * [Coding style guidelines](Coding-Style-Guidelines)
 * [Continuous integration with Travis CI](Continuous-Integration-with-TravisCI)
 
+## STM32F4 Pin Assignments
+
+* 
+
 ## Testing the components
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
 1. [Sending PWM signals to a single brushless motor](Sending-PWM-signals-to-ESC)
@@ -14,3 +18,4 @@ Hardware components testing can be found in the `<root directory>/test_hardware/
 
 ## Hardware design
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
+2. Prototype Schematic - PCB schematic PDF is at `docs/`
