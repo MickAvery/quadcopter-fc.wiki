@@ -1,0 +1,1 @@
+One of the available commands in the testshell is the `csv` command, where the output of all onboard sensors are outputting in TSV format (confusing I know, but the name will be fixed soon).
