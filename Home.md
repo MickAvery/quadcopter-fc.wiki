@@ -7,14 +7,17 @@
 
 ## STM32F4 Pin Assignments
 
-* 
+* Pin assignments can be found in the schematic in `docs/`
 
 ## Testing the components
+A test shell is available to the user when interfacing to the device via UART.
+
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
 1. [Sending PWM signals to a single brushless motor](Sending-PWM-signals-to-ESC)
 2. [Testing ST L3GD20H MEMS gyroscope module](L3GD20H-MEMS-gyroscope)
 3. Testing ST LIS3DSH MEMS accelerometer module (coming soon)
 4. Testing ST LSM6DSL 6-axis MEMS accelerometer + gyroscope module (coming soon)
+5. Testing Parallax Altimeter Module MS5607 (coming soon)
 
 ## Hardware design
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
