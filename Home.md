@@ -3,7 +3,7 @@
 
 ## Development workflow
 * [Coding style guidelines](Coding-Style-Guidelines)
-* [Continuous integration with Travis CI](Continuous Integration with TravisCI)
+* [Continuous integration with Travis CI](Continuous-Integration-with-TravisCI)
 
 ## Testing the components
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
