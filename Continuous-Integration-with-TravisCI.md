@@ -1,0 +1,1 @@
+To automate regression testing and to find bugs fast, I've added Continuous Integration to the development workflow. [Head to this link](https://travis-ci.org/MickAvery/quadcopter_flight_controller) to check out the results of the latest trigger.
