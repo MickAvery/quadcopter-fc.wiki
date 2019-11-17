@@ -21,4 +21,5 @@ Hardware components testing can be found in the `<root directory>/test_hardware/
 
 ## Useful References
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
-2. Prototype Schematic - PCB schematic PDF is at `docs/`
+2. [Binding FS-i6 Transmitter to FS-iA6B Transceiver](Binding-FS-iA6B-Transceiver-to-FS-i6-Remote)
+3. Prototype Schematic - PCB schematic PDF is at `docs/`
