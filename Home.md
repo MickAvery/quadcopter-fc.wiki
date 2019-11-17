@@ -19,6 +19,6 @@ Hardware components testing can be found in the `<root directory>/test_hardware/
 4. Testing ST LSM6DSL 6-axis MEMS accelerometer + gyroscope module (coming soon)
 5. Testing Parallax Altimeter Module MS5607 (coming soon)
 
-## Hardware design
+## Useful References
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
 2. Prototype Schematic - PCB schematic PDF is at `docs/`
