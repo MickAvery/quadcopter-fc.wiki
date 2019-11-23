@@ -1,1 +1,1 @@
-Lorem Ipsum
+![Software Architecture](https://imgur.com/cTFqrOJ)
