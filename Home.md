@@ -16,7 +16,7 @@
   * [IMU Engine](IMU-Engine)
   * [Motor Driver Module](Motor-Driver-Module)
 
-![Software Architecture](https://i.imgur.com/fHCK2CC.png)
+![Software Architecture](https://i.imgur.com/bUEfN3V.png)
 
 As shown above, the main controller interfaces with the Radio Transceiver module to get user input coming from the remote control, and interfaces with the IMU Engine to get data from the sensors.
 
