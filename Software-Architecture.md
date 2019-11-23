@@ -1,1 +1,1 @@
-![Software Architecture](https://imgur.com/cTFqrOJ)
+![Software Architecture](https://imgur.com/a/dDcW3Ct)
