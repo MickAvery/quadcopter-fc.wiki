@@ -9,8 +9,10 @@
 
 * Pin assignments can be found in the schematic in `docs/`
 
-## Software Components
-[Software Architecture](Software-Architecture)
+## [Software Components](Software-Architecture)
+
+Visit the link above for a diagram of the software architecture.
+
   * [Control Loop](Control-Loop)
   * [Radio Transceiver Module](Radio-Transceiver-Module)
   * [IMU Engine](IMU-Engine)
