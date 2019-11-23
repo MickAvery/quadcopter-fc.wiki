@@ -16,7 +16,7 @@
   * [IMU Engine](IMU-Engine)
   * [Motor Driver Module](Motor-Driver-Module)
 
-## Testing the components
+## Testing the hardware
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
 
 Hardware components testing can be found in the `<root directory>/test_hardware/` folder:
