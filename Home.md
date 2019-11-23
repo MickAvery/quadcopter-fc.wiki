@@ -9,6 +9,13 @@
 
 * Pin assignments can be found in the schematic in `docs/`
 
+## Software Components
+[Software Architecture](Software-Architecture)
+  * [Control Loop](Control-Loop)
+  * [Radio Transceiver Module](Radio-Transceiver-Module)
+  * [IMU Engine](IMU-Engine)
+  * [Motor Driver Module](Motor-Driver-Module)
+
 ## Testing the components
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
 
