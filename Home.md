@@ -9,14 +9,20 @@
 
 * Pin assignments can be found in the schematic in `docs/`
 
-## [Software Components](Software-Architecture)
-
-Visit the link above for a diagram of the software architecture.
+## Software Components
 
   * [Control Loop](Control-Loop)
   * [Radio Transceiver Module](Radio-Transceiver-Module)
   * [IMU Engine](IMU-Engine)
   * [Motor Driver Module](Motor-Driver-Module)
+
+![Software Architecture](https://i.imgur.com/fHCK2CC.png)
+
+As shown above, the main controller interfaces with the Radio Transceiver module to get user input coming from the remote control, and interfaces with the IMU Engine to get data from the sensors.
+
+The main controller then inputs information to PID controllers to determine how to drive the motors.
+
+A test shell is available for developers to easily determine the state of the system and its components.
 
 ## Testing the hardware
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
