@@ -1,1 +1,1 @@
-![Software Architecture](https://imgur.com/fHCK2CC)
+![Software Architecture](https://i.imgur.com/fHCK2CC.png)
