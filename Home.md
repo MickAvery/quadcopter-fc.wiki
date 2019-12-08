@@ -24,6 +24,10 @@ The main controller then inputs information to PID controllers to determine how 
 
 A test shell is available for developers to easily determine the state of the system and its components.
 
+## Hardware Prototype
+
+![Flight Controller Prototype](https://i.imgur.com/b8XdC54.jpg)
+
 ## Testing the hardware
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
 
