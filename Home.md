@@ -38,8 +38,13 @@ A test shell is available for developers to easily determine the state of the sy
 8. ST 6DOF Gyroscope+Accelerometer LSM6DSL
 9. STM32F4-DISCOVERY board
 
-## Testing the hardware
+## Test Shell
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
+
+The following commands are available:
+* `tsv` - display the gyroscope, accelerometer, magnetometer, and Euler angles in TSV format
+* `ppm` - display the signals coming from the receiver
+* `mag_calibrate` - calibrate the magnetometer
 
 ## Useful References
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
