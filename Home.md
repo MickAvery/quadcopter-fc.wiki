@@ -28,6 +28,16 @@ A test shell is available for developers to easily determine the state of the sy
 
 ![Flight Controller Prototype](https://i.imgur.com/b8XdC54.jpg)
 
+1. USB interface for debugging (ST-Link)
+2. (Under the ST-Link USB interface) UART pins to access test shell
+3. Interface pins for FS-iA6B Receiver (VCC, GND, PPM)
+4. VCC and GND pins to power the board, using the Battery Elimination Circuit (BEC) from the ESC
+5. PWM output going to each of the ESCs
+6. Parallax Altmeter Module MS5607
+7. ST Magnetometer LIS2MDL
+8. ST 6DOF Gyroscope+Accelerometer LSM6DSL
+9. STM32F4-DISCOVERY board
+
 ## Testing the hardware
 A test shell is available to the user when interfacing to the device via UART (baudrate = 921600).
 
