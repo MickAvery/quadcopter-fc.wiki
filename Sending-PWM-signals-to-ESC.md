@@ -22,7 +22,7 @@ The main components of the software are:
 4. Shell Prompt Driver (to controll PWM duty cycle percentage)
 
 ## Pulse Width Modulation
-The STM32F4 board sends a 400MHz PWM signal to the ESC, with the maximum and minimum pulse widths set to 2ms and 1ms respectively. This is in line with ESC specifications. Online research suggests a PWM frequency of 50Hz to 400Hz, I chose 400Hz because it's then easy to compute how long the pulse width is so that they range from 1ms to 2ms, and signal refreshing becomes so much smoother.
+The STM32F4 board sends a 400Hz PWM signal to the ESC, with the maximum and minimum pulse widths set to 2ms and 1ms respectively. This is in line with ESC specifications. Online research suggests a PWM frequency of 50Hz to 400Hz, I chose 400Hz because it's then easy to compute how long the pulse width is so that they range from 1ms to 2ms, and signal refreshing becomes so much smoother.
 
 ## Assembly
 The demo uses PIN-B7 of the STM32F4 board to drive PWM signals to the ESC. You need jumper wires to connect the board and ESC.
