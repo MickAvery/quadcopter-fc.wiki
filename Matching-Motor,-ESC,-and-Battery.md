@@ -55,4 +55,4 @@ thrust_per_motor = 950g
 total_thrust = (4 motors) * (thrust_per_motor) = 3800g = 3.8kg
 ```
 
-If we have a quadcopter using four EMAX MT2216 motors, then they're able to provide a total thrust of 3.8kg. That means our quadcopter's weight shouldn't go over 19kg.
+If we have a quadcopter using four EMAX MT2216 motors, then they're able to provide a total thrust of 3.8kg. That means our quadcopter's weight shouldn't go over 1.9kg.
