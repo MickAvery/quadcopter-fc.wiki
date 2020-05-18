@@ -6,7 +6,7 @@ Most of the information here was taken from [this Hobby Warehouse post on exactl
 
 ### Kv (back-EMF constant)
 
-Choose the Kv constant ([or back-EMF constant](https://en.wikipedia.org/wiki/Motor_constants)) that you need (**NOT** kilovolts - more about the Kv constant [here](http://learningrc.com/motor-kv/)). While it seems that the Kv constant has to do with the max RPM that the motor can handle, it actually relates more to the **torque** that it can apply. From my understanding, lower a lower Kv constant means less current is required to generate the same amount of torque as a higher Kv constant.
+Choose the Kv constant ([or back-EMF constant](https://en.wikipedia.org/wiki/Motor_constants)) that you need (this is **NOT** kilovolts - more about the Kv constant [here](http://learningrc.com/motor-kv/)). While it seems that the Kv constant has to do with the max RPM that the motor can handle, it actually relates more to the **torque** that it can apply. From my understanding, a lower Kv constant means less current is required to generate the same amount of torque as a higher Kv constant.
 
 ### Determine motor amperage.
 
