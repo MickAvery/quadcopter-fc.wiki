@@ -1,1 +1,1 @@
-Lorem Ipsum
+The **Motor Driver Module** is responsible for feeding signals to the ESCs to drive the brushless motors. PWM pulses are fed into each of the four motors, with a frequency of 400Hz. Typical ranges for PWM high-level time is 1000us-2000us. Above a pulse width of 1000us, the motors begin to spin, reaching its max rpm at a pulse width of 2000us.
