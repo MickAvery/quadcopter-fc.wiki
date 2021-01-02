@@ -45,6 +45,7 @@ The following commands are available:
 * `tsv` - display the gyroscope, accelerometer, magnetometer, and Euler angles in TSV format
 * `ppm` - display the signals coming from the receiver
 * `mag_calibrate` - calibrate the magnetometer
+* `throttle-bypass` - connect throttle input to PWM output, bypassing main controller (useful for motor testing, ESC calibrations)
 
 ## Useful References
 1. [Choosing and matching motor, ESC, and battery](Matching-Motor,-ESC,-and-Battery)
