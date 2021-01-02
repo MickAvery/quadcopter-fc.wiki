@@ -11,7 +11,7 @@
 
 ## Software Components
 
-  * [Control Loop](Control-Loop)
+  * [Main Controller](Main-Controller)
   * [Radio Transceiver Module](Radio-Transceiver-Module)
   * [IMU Engine](IMU-Engine)
   * [Motor Driver Module](Motor-Driver-Module)
